@@ -21,11 +21,7 @@ settings put global uclamp_min_high_scheduling_group 20
 settings put global uclamp_min_latency_sensitive 30
 
 # ================= GPU / RENDER =================
-setprop debug.hwui.renderer skiavk
-setprop debug.hwui.default_renderer skiavk
-setprop debug.renderengine.backend skiavk
 setprop debug.renderengine.vulkan true
-
 setprop debug.hwui.render_thread true
 setprop debug.hwui.render_thread_count 2
 setprop debug.skia.num_render_threads 2
